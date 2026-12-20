@@ -52,7 +52,13 @@
     "test:watch": "bun test --watch"
   },
   "dependencies": {
-    "@opentui/core": "^0.5.11",
+    "@opentui/core": "0.5.11",
+    "@opentui/core-darwin-arm64": "^0.9.19",
+    "@opentui/core-darwin-x64": "^0.9.19",
+    "@opentui/core-linux-arm64": "^0.9.19",
+    "@opentui/core-linux-arm64-musl": "^0.9.19",
+    "@opentui/core-linux-x64": "^0.9.19",
+    "@opentui/core-linux-x64-musl": "^0.9.19",
     "@opentui/solid": "^0.5.11",
     "solid-js": "^1.9.15",
     "tree-sitter-wasms": "^0.1.13"
