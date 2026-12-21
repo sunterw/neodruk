@@ -32,11 +32,14 @@ export function copyToClipboard(text: string): boolean {
     return true
   }
   for (const [command, args] of COPY) {
-    // Spawning a missing binary costs a failed fork; a PATH lookup does not.
     if (!Bun.which(command)) {
       continue
     }
-    const run = spawnSync(command, args, { input: text, timeout: 2000 })
+    const run = spawnSync(command, args, {
+      input: text,
+      timeout: 2000,
+      stdio: ['pipe', 'ignore', 'ignore'],
+    })
     if (!run.error && run.status === 0) {
       return true
     }
