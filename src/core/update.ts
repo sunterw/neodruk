@@ -37,7 +37,7 @@ export function currentVersion(): string {
     dir = parent
   }
   */
-  return '1.40.3'
+  return '1.40.4'
 }
 
 export function isNewer(latest: string, current: string): boolean {
