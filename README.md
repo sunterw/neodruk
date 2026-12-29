@@ -4,7 +4,7 @@
 Сейчас druk ушёл в архив :(
 *(https://github.com/letstri/druk)*
 
-NeoDruk - Это форк druk который продолжает развивать его. (надеюсь не в худшую сторону)
+[NeoDruk](https://neodruk.neocities.org/) - Это форк druk который продолжает развивать его. (надеюсь не в худшую сторону)
 
 ## Установка
 1 Откройте страницу [релизов](https://github.com/sunterw/neodruk/releases)
