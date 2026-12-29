@@ -40,10 +40,6 @@ echo 'set path = ( /opt/neodruk/bin $path )' >> ~/.cshrc
 echo 'set path = ( /opt/neodruk/bin $path )' >> ~/.tcshrc
 ```
 
-```sh/ash/dash
-echo 'export PATH="/opt/neodruk/bin:$PATH"' >> ~/.shinit
-```
-
 ```fish
 fish_add_path /opt/neodruk/bin
 ```

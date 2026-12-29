@@ -2,14 +2,43 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <style>
-    .text1 {
-      text-align: center;
-    }
-  </style>
   <title>NeoDruk</title>
 </head>
 <body>
-  <h1 class="text1">NeoDruk</h1>
+<h1 id="neodruk">NeoDruk</h1>
+<p><a href="https://druk.sh">Druk</a> - Это современный терминальный редактор кода написанный <a href="https://github.com/letstri">letstri</a>.</p>
+<p>Сейчас druk ушёл в архив :(
+<em>(<a href="https://github.com/letstri/druk">https://github.com/letstri/druk</a>)</em></p>
+<p>NeoDruk - Это форк druk который продолжает развивать его. (надеюсь не в худшую сторону)</p>
+<h2 id="-">Установка</h2>
+<p>1 Откройте страницу <a href="https://github.com/sunterw/neodruk/releases">релизов</a>
+<strong><a href="https://github.com/sunterw/neodruk/releases">https://github.com/sunterw/neodruk/releases</a></strong></p>
+<p>2 Выберете архитектуру/ОС и установите архив</p>
+<p>3 Распакуйте архив в удобный каталог и перейдите в него</p>
+<p>4 Запустите скрипт install.sh с правами суперпользователя</p>
+<pre><code class="lang-bash">sudo ./<span class="hljs-keyword">install</span>.sh
+</code></pre>
+<p>5 Добавьте каталог /opt/neodruk/bin в PATH для вашей оболочки</p>
+<pre><code class="lang-bash"><span class="hljs-built_in">echo</span> 'export <span class="hljs-built_in">PATH</span>="/opt/neodruk/bin:$<span class="hljs-built_in">PATH</span>"' &gt;&gt; ~/.bashrc
+</code></pre>
+<pre><code class="lang-zsh"><span class="hljs-built_in">echo</span> 'export <span class="hljs-built_in">PATH</span>="/opt/neodruk/bin:$<span class="hljs-built_in">PATH</span>"' &gt;&gt; ~/.zshrc
+</code></pre>
+<pre><code class="lang-ksh"><span class="hljs-built_in">echo</span> 'export <span class="hljs-built_in">PATH</span>="/opt/neodruk/bin:$<span class="hljs-built_in">PATH</span>"' &gt;&gt; ~/.kshrc
+</code></pre>
+<pre><code class="lang-csh"><span class="hljs-built_in">echo</span> '<span class="hljs-built_in">set</span> <span class="hljs-built_in">path</span> = ( /opt/neodruk/bin $<span class="hljs-built_in">path</span> )' &gt;&gt; ~/.cshrc
+</code></pre>
+<pre><code class="lang-tcsh"><span class="hljs-built_in">echo</span> '<span class="hljs-built_in">set</span> <span class="hljs-built_in">path</span> = ( /opt/neodruk/bin $<span class="hljs-built_in">path</span> )' &gt;&gt; ~/.tcshrc
+</code></pre>
+<pre><code class="lang-fish"><span class="hljs-symbol">fish_add_path</span> /<span class="hljs-meta">opt</span>/neodruk/<span class="hljs-keyword">bin</span>
+</code></pre>
+<h2 id="-">Установка расширений</h2>
+<h3 id="-1">Способ 1</h3>
+<p>1 Нажмите CTRL+ALT+X/CONTROL+OPT+X</p>
+<p>2 Выберете расширение и нажмите ENTER/RETURN</p>
+<h3 id="-2">Способ 2</h3>
+<p>Если по какой-то причине маркетплейс расширений не работает в каталоге /opt/neodruk/ext есть их копии.</p>
+<p>Установить их можно такой командой:</p>
+<pre><code class="lang-bash">sudo cp -r <span class="hljs-regexp">/opt/</span>neodruk<span class="hljs-regexp">/ext/</span>НАЗВАНИЕ_РАСШИРЕНИЯ <span class="hljs-regexp">/home/</span>ВАШ_ПОЛЬЗОВАТЕЛЬ<span class="hljs-regexp">/.config/</span>druk<span class="hljs-regexp">/extensions/</span>
+</code></pre>
 </body>
 </html>
